@@ -1,0 +1,20 @@
+name: Suggest a check
+description: Something httpaudit should test for.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it check?
+      description: What does it catch, and why does it matter?
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Spec or reference
+      placeholder: Link to the RFC, MDN page, OWASP guide or write-up
+  - type: input
+    id: example
+    attributes:
+      label: A site that fails it (optional)
