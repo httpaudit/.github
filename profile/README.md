@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://httpaudit.vercel.app"><b>Scan a site</b></a> ·
   <a href="https://github.com/httpaudit/httpaudit#readme">CLI docs</a> ·
-  <a href="https://github.com/httpaudit/httpaudit#github-action">GitHub Action</a> ·
+  <a href="https://github.com/marketplace/actions/http-audit">GitHub Action</a> ·
   <a href="https://www.npmjs.com/package/httpaudit">npm</a>
 </p>
 
